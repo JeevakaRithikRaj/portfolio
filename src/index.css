@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom premium scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e1e1e;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e2b43b;
+}
+
+/* Smooth scrolling for anchor tabs */
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+}
+
+/* Elegant radial gold glow highlights */
+.glow-accent {
+  text-shadow: 0 0 12px rgba(226, 180, 59, 0.25);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3d078 0%, #e2b43b 50%, #b8860b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Premium, highly elegant typography styling for ‘Jeevaka Rithik Raj R’ */
+.stylish-name {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  background: linear-gradient(135deg, #ffffff 0%, #ffe9a6 35%, #e2b43b 70%, #b8860b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 10px rgba(226, 180, 59, 0.15));
+  letter-spacing: 0.02em;
+}
+
+
